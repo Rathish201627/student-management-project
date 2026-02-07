@@ -1,0 +1,22 @@
+<h2>Student Details</h2>
+<div id="details"></div>
+
+<script>
+const API = "/students";
+const id = new URLSearchParams(window.location.search).get("id");
+
+fetch(API)
+  .then(res => res.json())
+  .then(data => {
+    const s = data.find(stu => stu.id == id);
+    document.getElementById("details").innerHTML = `
+      <p><b>Name:</b> ${s.name}</p>
+      <p><b>Roll:</b> ${s.roll}</p>
+      <p><b>Department:</b> ${s.dept}</p>
+      <p><b>Year:</b> ${s.year}</p>
+      <p><b>Email:</b> ${s.email}</p>
+      <p><b>Phone:</b> ${s.phone}</p>
+      <a href="index.html">⬅ Back</a>
+    `;
+  });
+</script>

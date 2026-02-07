@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-mesh"></div>
+
+    <div class="container">
+        <header>
+            <h1>Student Portal</h1>
+            <p>Manage student records with ease.</p>
+        </header>
+
+        <section class="control-panel glass-panel">
+            <div class="input-group">
+                <input id="name" type="text" placeholder=" " autocomplete="off">
+                <label for="name">Student Name</label>
+            </div>
+            <div class="input-group">
+                <input id="dept" type="text" placeholder=" " autocomplete="off">
+                <label for="dept">Department</label>
+            </div>
+            <button onclick="addStudent()" class="btn-primary">Add Student</button>
+        </section>
+
+        <section class="list-section">
+            <h2>Current Students</h2>
+            <ul id="studentList" class="student-list">
+                <!-- Students will be injected here -->
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
